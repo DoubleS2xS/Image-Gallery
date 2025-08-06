@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <link rel="stylesheet" href="style.css">
+    <title>Image Gallery</title>
+</head>
+<body>
+
+  <div class="full-img">
+      <img src="images/img1.jpg" class="open-img">
+      <span class="close" onclick="closeImg()">X</span>
+  </div>
+
+  <div class="img-gallery">
+      <img src="images/img1.jpg" class="img-gallery__img" onclick="openImg(this.src)">
+      <img src="images/img2.jpg" class="img-gallery__img" onclick="openImg(this.src)">
+      <img src="images/img3.jpg" class="img-gallery__img" onclick="openImg(this.src)">
+      <img src="images/img4.jpg" class="img-gallery__img" onclick="openImg(this.src)">
+      <img src="images/img5.jpg" class="img-gallery__img" onclick="openImg(this.src)">
+      <img src="images/img6.jpg" class="img-gallery__img" onclick="openImg(this.src)">
+      <img src="images/img7.jpg" class="img-gallery__img" onclick="openImg(this.src)">
+      <img src="images/img8.jpg" class="img-gallery__img" onclick="openImg(this.src)">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
