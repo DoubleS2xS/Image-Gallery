@@ -9,3 +9,15 @@ function openImg(pic){
 function closeImg(){
     fullImgBox.style.display = "none";
 }
+
+fullImgBox.addEventListener("click", function (e) {
+    if (e.target === fullImgBox || e.target.classList.contains("close")) {
+        closeImg();
+    }
+});
+
+document.addEventListener("keydown", function(e){
+    if (e.key === "Escape") {
+        closeImg();
+    }
+});
